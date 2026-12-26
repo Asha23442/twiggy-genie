@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Agentic food ordering platform connecting Google Gemini to a real Commerce API over authenticated Streamable HTTP MCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
